@@ -89,7 +89,7 @@ cuando alguien vuelve a compartir el link desde la página.
 | # | Pendiente | Dueño | Qué dice hoy la página |
 |---|---|---|---|
 | 1 | Consentimiento, Términos y Privacidad | Diego | Texto borrador; los links apuntan a `/terminos` y `/privacidad`, que todavía no existen |
-| 2 | Líneas de ayuda definitivas | Pablo | Las públicas: 135 (CABA y GBA), SAME 107, 911 |
+| 2 | Líneas de ayuda definitivas | Pablo | 0800-999-0091, 135 con (011) 5275-1135, SAME 107 y 911 |
 | 3 | Duración del piloto y escuchas diarias | Los tres | "Dura entre 10 y 21 días, unos minutos por día" |
 | 4 | Dominio y email de contacto | Federico / Gus | `DOMINIO-DEFINITIVO` en los metadatos; no hay link de Contacto |
 | 5 | Disponibilidad de la marca Zenia en INPI | Federico | Logo e isotipo salen de `assets/img/`; el wordmark es texto en Bricolage, se cambia en un lugar |
